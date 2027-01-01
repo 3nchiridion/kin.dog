@@ -1,0 +1,21 @@
+{
+  "name": "kin.dog",
+  "version": "0.1.0",
+  "private": true,
+  "description": "kin.dog: see how big a dog really is. A breed guide design project by Derek Siriboe, Enchiridion.",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check"
+  },
+  "dependencies": {
+    "@fontsource/lato": "^6.0.2",
+    "astro": "^6.4.4"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "typescript": "^5.7.2"
+  }
+}
