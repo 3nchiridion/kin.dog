@@ -1,0 +1,39 @@
+---
+// kin.dog — breed scene prototype (portfolio design project).
+// Standalone page: it does not use Base.astro, the Kin app tokens, or global.css.
+// The previous app landing page is in git history (see the commit that added this file).
+import '@fontsource/lato/300.css';
+import '@fontsource/lato/400.css';
+import '@fontsource/lato/700.css';
+import '../breeds/scene.css';
+import body from '../breeds/scene.html?raw';
+import script from '../breeds/scene.js?raw';
+
+const title = 'kin.dog — see how big a dog really is';
+const description =
+  'Pick a breed and see it to scale beside you, a door and a sofa. A design prototype by Derek Siriboe, Enchiridion.';
+const og = new URL('/og.png', Astro.site);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={Astro.site} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#F3F4F1" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={Astro.site} />
+    <meta property="og:image" content={og} />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <Fragment set:html={body} />
+    <script is:inline set:html={script} />
+  </body>
+</html>
