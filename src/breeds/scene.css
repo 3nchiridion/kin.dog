@@ -12,7 +12,9 @@ a:hover { color: #084C37; }
 
 .top, main, .foot { max-width: 1120px; margin: 0 auto; padding-inline: 24px; }
 .top { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 16px; padding-top: 20px; }
-.mark { flex: 1 1 100px; min-height: 44px; display: flex; align-items: center; font-weight: 700; font-size: 18px; letter-spacing: .01em; color: var(--ink); text-decoration: none; }
+.mark { flex: 1 1 100px; min-height: 44px; display: flex; align-items: center; gap: 10px; }
+.mark a { font-weight: 700; font-size: 18px; letter-spacing: .01em; color: var(--ink); text-decoration: none; }
+.wip { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #0B6E4F; border: 1px solid currentColor; border-radius: 999px; padding: 3px 8px 2px; white-space: nowrap; }
 .search { position: relative; flex: 2 1 240px; max-width: 400px; }
 .search input { width: 100%; min-height: 44px; padding: 0 18px; border: 1px solid var(--line); border-radius: 999px; background: #fff; font-size: 16px; }
 .search input::placeholder { color: #6A7076; }
